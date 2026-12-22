@@ -1,0 +1,826 @@
+<!DOCTYPE html>
+<html lang="en-ZA">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#FCC802" />
+  <meta name="description" content="Online child registration portal for Badirile Early Childhood Development Centre, Brandvlei Badirile Location, Randfontein, 1759. Simple, mobile-friendly, POPIA-compliant enrolment for parents." />
+  <title>Badirile Early Childhood Development Centre | Registration Portal</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body class="view-home">
+  <!-- Fixed background with attached Badirile artwork -->
+  <div class="app-bg" id="app-bg" aria-hidden="true"></div>
+
+  <div class="app-shell">
+    <!-- ==================== HEADER ==================== -->
+    <header class="site-header">
+      <div class="header-inner">
+        <button type="button" class="brand-btn" id="btn-brand-home" aria-label="Go to Badirile ECD Centre home">
+          <div class="logo-badge" id="header-logo-box">
+            <img src="./assets/badirile-logo-opt.jpg" alt="Badirile Early Childhood Development Centre Logo" />
+          </div>
+          <div class="brand-text">
+            <div class="brand-name">Badirile Early Childhood Development Centre</div>
+            <div class="brand-sub">Brandvlei Badirile Location, Randfontein, 1759</div>
+          </div>
+        </button>
+
+        <nav class="header-actions" id="header-nav" aria-label="Main navigation">
+          <button type="button" class="header-pill" id="nav-parent-btn">
+            <span aria-hidden="true">👪</span>
+            <span class="pill-label-desktop">Parent</span>
+          </button>
+          <button type="button" class="header-pill pill-admin" id="nav-admin-btn">
+            <span aria-hidden="true">🔒</span>
+            <span class="pill-label-desktop">Admin</span>
+          </button>
+        </nav>
+      </div>
+    </header>
+
+    <!-- ==================== MAIN ==================== -->
+    <main class="main-content">
+
+      <!-- ============ VIEW 1: HOME ============ -->
+      <section id="view-home" class="view-section active" aria-labelledby="home-title">
+        <!-- Generous open space so the attached Badirile children artwork shines brightly -->
+        <div class="hero-spacer" aria-hidden="true"></div>
+
+        <div class="hero-card">
+          <div class="hero-badge-row">
+            <span class="hero-tag tag-blue">📍 Brandvlei, Randfontein 1759</span>
+            <span class="hero-tag tag-green">Safe &amp; Caring</span>
+            <span class="hero-tag tag-orange">2026 / 2027 Enrolment</span>
+          </div>
+          <h1 class="hero-title" id="home-title">Welcome to Badirile ECD Centre!</h1>
+          <p class="hero-desc">
+            Register your child quickly from your phone. Safe, playful learning in a loving crèche environment.
+          </p>
+
+          <div class="hero-cta-grid">
+            <button type="button" class="btn btn-green btn-lg btn-full-row" id="home-register-btn">
+              <span aria-hidden="true">✏️</span> Register My Child Now
+            </button>
+            <button type="button" class="btn btn-blue btn-lg" id="home-parent-login-btn">
+              <span aria-hidden="true">👪</span> Parent Login
+            </button>
+            <button type="button" class="btn btn-navy btn-lg" id="home-admin-login-btn">
+              <span aria-hidden="true">🔐</span> Admin Login
+            </button>
+          </div>
+        </div>
+
+        <!-- Quick Fees & Schedule Highlights -->
+        <div class="info-grid">
+          <div class="info-card accent-green">
+            <div class="info-icon" aria-hidden="true">💵</div>
+            <h3>Start Registration</h3>
+            <div class="info-big" id="home-total-due">R400</div>
+            <p id="home-fee-breakdown">R100 Admin + R300 First Month</p>
+          </div>
+          <div class="info-card accent-blue">
+            <div class="info-icon" aria-hidden="true">📅</div>
+            <h3>Choose Payment Date</h3>
+            <div class="info-big">1 · 7 · 15 · 25</div>
+            <p>Pick the day of the month that works for you</p>
+          </div>
+          <div class="info-card accent-orange">
+            <div class="info-icon" aria-hidden="true">💳</div>
+            <h3>Easy Payment Ways</h3>
+            <div class="info-big" style="font-size:21px; padding:4px 0;">Cash · EFT · Capitec</div>
+            <p>Optional fees (Aftercare, Transport, Stationery): R0</p>
+          </div>
+        </div>
+
+        <!-- WhatsApp Quick Contact Strip -->
+        <div class="wa-strip">
+          <div class="wa-strip-text">
+            <h3>Need Help With Registration?</h3>
+            <p>Chat with us anytime on WhatsApp: <strong>066 160 9051</strong></p>
+          </div>
+          <a class="wa-strip-btn" href="https://wa.me/27661609051?text=Hello%20Badirile%20ECD%20Centre%2C%20I%20need%20help%20with%20registration." target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="#16A34A" aria-hidden="true">
+              <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38c1.45.79 3.08 1.21 4.79 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.82 14.01c-.24.68-1.42 1.3-1.95 1.38-.5.08-1.13.11-1.82-.11-.42-.13-.96-.31-1.65-.61-2.9-1.25-4.79-4.18-4.94-4.38-.15-.2-1.18-1.57-1.18-2.99 0-1.42.75-2.12 1.01-2.41.27-.29.58-.36.78-.36h.56c.18 0 .42-.07.66.5.24.58.83 2.02.9 2.17.07.15.12.32.02.52-.1.2-.15.32-.29.49-.15.17-.31.38-.44.51-.15.15-.3.31-.13.6.17.29.76 1.25 1.63 2.03 1.12 1 2.06 1.31 2.35 1.46.29.15.46.12.63-.07.17-.2.73-.85.92-1.14.2-.29.39-.24.66-.15.27.1 1.7.8 1.99.95.29.15.49.22.56.34.07.12.07.7-.17 1.38z"/>
+            </svg>
+            Chat on WhatsApp
+          </a>
+        </div>
+
+        <!-- Required POPIA Notice -->
+        <div class="popia-box" style="max-width:860px; margin:0 auto;">
+          <span class="popia-icon" aria-hidden="true">🛡️</span>
+          <div>
+            <strong>Privacy &amp; POPIA Notice:</strong>
+            Your information will only be used for crèche registration at Badirile ECD Centre and will be kept private in line with POPIA.
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ VIEW 2: REGISTRATION WIZARD ============ -->
+      <section id="view-register" class="view-section" aria-labelledby="reg-title">
+        <div class="back-bar">
+          <button type="button" class="back-btn" id="reg-back-home">← Back to Home</button>
+        </div>
+
+        <div class="panel">
+          <div class="panel-header">
+            <div>
+              <h1 class="panel-title" id="reg-title">Child Registration Form</h1>
+              <p class="panel-subtitle" id="reg-subtitle">Fill in these 3 easy steps. Fields with <span class="req">*</span> are required.</p>
+            </div>
+          </div>
+
+          <!-- 3-Step Progress -->
+          <div class="stepper" role="tablist" aria-label="Registration steps">
+            <div class="step-item active" id="stepper-1" data-step="1" role="tab">
+              <span class="step-num">1</span>
+              <span class="step-label">Parent Details</span>
+            </div>
+            <div class="step-item" id="stepper-2" data-step="2" role="tab">
+              <span class="step-num">2</span>
+              <span class="step-label">Child Details</span>
+            </div>
+            <div class="step-item" id="stepper-3" data-step="3" role="tab">
+              <span class="step-num">3</span>
+              <span class="step-label">Fees &amp; Submit</span>
+            </div>
+          </div>
+
+          <form id="registration-form" novalidate>
+            <!-- STEP 1: PARENT REGISTRATION -->
+            <div id="reg-step-1">
+              <div class="popia-box">
+                <span class="popia-icon" aria-hidden="true">🛡️</span>
+                <div>
+                  Your information will only be used for crèche registration at Badirile ECD Centre and will be kept private in line with POPIA. Other parents can never see your ID number.
+                </div>
+              </div>
+
+              <div class="form-section-title">👤 Parent / Guardian Details</div>
+              <div class="form-grid cols-2">
+                <div class="field" id="field-p-first">
+                  <label for="p-first">Parent First Name <span class="req">*</span></label>
+                  <input class="input" id="p-first" type="text" placeholder="e.g. Thandi" autocomplete="given-name" required />
+                  <span class="field-error">Please enter parent first name.</span>
+                </div>
+                <div class="field" id="field-p-last">
+                  <label for="p-last">Parent Surname <span class="req">*</span></label>
+                  <input class="input" id="p-last" type="text" placeholder="e.g. Mokoena" autocomplete="family-name" required />
+                  <span class="field-error">Please enter parent surname.</span>
+                </div>
+              </div>
+
+              <div class="form-grid cols-2 mt-2">
+                <div class="field" id="field-p-id">
+                  <label for="p-id">ID Number <span class="req">*</span> <span class="opt-tag">(Private — Admin only)</span></label>
+                  <input class="input mono" id="p-id" type="text" inputmode="numeric" maxlength="16" placeholder="e.g. 9204155123084" required />
+                  <span class="field-hint">13-digit SA ID number (or passport number)</span>
+                  <span class="field-error">Please enter a valid ID number (6–16 characters).</span>
+                </div>
+                <div class="field" id="field-p-phone">
+                  <label for="p-phone">Phone Number <span class="req">*</span></label>
+                  <input class="input" id="p-phone" type="tel" inputmode="tel" placeholder="e.g. 082 123 4567" autocomplete="tel" required />
+                  <span class="field-hint">Used to log in and for urgent updates</span>
+                  <span class="field-error">Please enter a valid 10-digit SA phone number.</span>
+                </div>
+              </div>
+
+              <div class="field mt-2" id="field-p-address">
+                <label for="p-address">Home Address <span class="req">*</span></label>
+                <textarea class="textarea" id="p-address" placeholder="Street / Stand number, Township / Suburb" autocomplete="street-address" required></textarea>
+                <span class="field-error">Please enter your home address.</span>
+              </div>
+
+              <div class="form-section-title orange">🤝 Next of Kin (Emergency Backup)</div>
+              <div class="form-grid cols-2">
+                <div class="field" id="field-nok-first">
+                  <label for="nok-first">Next of Kin Name <span class="req">*</span></label>
+                  <input class="input" id="nok-first" type="text" placeholder="e.g. Maria" required />
+                  <span class="field-error">Please enter next of kin name.</span>
+                </div>
+                <div class="field" id="field-nok-last">
+                  <label for="nok-last">Next of Kin Surname <span class="req">*</span></label>
+                  <input class="input" id="nok-last" type="text" placeholder="e.g. Mokoena" required />
+                  <span class="field-error">Please enter next of kin surname.</span>
+                </div>
+              </div>
+
+              <div class="form-grid cols-2 mt-2">
+                <div class="field" id="field-nok-rel">
+                  <label for="nok-rel">Relationship <span class="req">*</span></label>
+                  <select class="select" id="nok-rel" required>
+                    <option value="">Choose relationship...</option>
+                    <option value="Grandmother">Grandmother</option>
+                    <option value="Grandfather">Grandfather</option>
+                    <option value="Mother / Father">Mother / Father</option>
+                    <option value="Partner / Spouse">Partner / Spouse</option>
+                    <option value="Aunt">Aunt</option>
+                    <option value="Uncle">Uncle</option>
+                    <option value="Sister / Brother">Sister / Brother</option>
+                    <option value="Neighbour">Neighbour</option>
+                    <option value="Other">Other</option>
+                  </select>
+                  <span class="field-error">Please select a relationship.</span>
+                </div>
+                <div class="field" id="field-nok-phone">
+                  <label for="nok-phone">Next of Kin Phone Number <span class="req">*</span></label>
+                  <input class="input" id="nok-phone" type="tel" inputmode="tel" placeholder="e.g. 071 987 6543" required />
+                  <span class="field-error">Please enter a valid phone number.</span>
+                </div>
+              </div>
+
+              <div class="form-section-title green">📄 Upload Certified ID Copy</div>
+              <div class="field" id="field-p-id-doc">
+                <div class="upload-box" id="box-p-id-doc">
+                  <input type="file" id="p-id-doc" accept="image/*,.pdf" />
+                  <div class="upload-icon" aria-hidden="true">📷</div>
+                  <div class="upload-title">Tap to Upload Certified ID Copy (Photo or PDF)</div>
+                  <div class="upload-sub">Clear photo of certified SA ID card/book or PDF file</div>
+                  <div id="preview-p-id-doc" class="hidden"></div>
+                </div>
+                <span class="field-hint">Strongly recommended now — Admin checks who uploaded their ID copy. You can also upload later from your Parent Login.</span>
+              </div>
+
+              <div class="form-section-title" id="pw-section-title">🔑 Create Your Login Password</div>
+              <div id="pw-section-fields">
+                <div class="form-grid cols-2">
+                  <div class="field" id="field-p-pass">
+                    <label for="p-pass">Create Password <span class="req">*</span></label>
+                    <div class="pw-wrap">
+                      <input class="input" id="p-pass" type="password" placeholder="At least 6 characters" autocomplete="new-password" required />
+                      <button type="button" class="pw-toggle" data-toggle-pw="p-pass">Show</button>
+                    </div>
+                    <span class="field-error">Password must be at least 6 characters.</span>
+                  </div>
+                  <div class="field" id="field-p-pass2">
+                    <label for="p-pass2">Confirm Password <span class="req">*</span></label>
+                    <div class="pw-wrap">
+                      <input class="input" id="p-pass2" type="password" placeholder="Type password again" autocomplete="new-password" required />
+                      <button type="button" class="pw-toggle" data-toggle-pw="p-pass2">Show</button>
+                    </div>
+                    <span class="field-error">Passwords do not match.</span>
+                  </div>
+                </div>
+
+                <div class="field mt-2" id="field-popia">
+                  <label class="popia-consent-label">
+                    <input type="checkbox" id="popia-consent" required />
+                    <span>I agree that my information will only be used for crèche registration at Badirile ECD Centre in line with POPIA.</span>
+                  </label>
+                  <span class="field-error">Please tick the POPIA box to continue.</span>
+                </div>
+              </div>
+
+              <div class="form-nav-bar">
+                <button type="button" class="btn btn-blue btn-lg" id="btn-to-step-2">Next: Child Details →</button>
+              </div>
+            </div>
+
+            <!-- STEP 2: CHILD REGISTRATION -->
+            <div id="reg-step-2" class="hidden">
+              <div class="form-section-title green">🧒 Child Details</div>
+
+              <div class="form-grid cols-2">
+                <div class="field" id="field-c-first">
+                  <label for="c-first">Child First Name <span class="req">*</span></label>
+                  <input class="input" id="c-first" type="text" placeholder="e.g. Kgosi" required />
+                  <span class="field-error">Please enter child first name.</span>
+                </div>
+                <div class="field" id="field-c-last">
+                  <label for="c-last">Child Surname <span class="req">*</span></label>
+                  <input class="input" id="c-last" type="text" placeholder="e.g. Mokoena" required />
+                  <span class="field-error">Please enter child surname.</span>
+                </div>
+              </div>
+
+              <div class="form-grid cols-2 mt-2">
+                <div class="field" id="field-c-id">
+                  <label for="c-id">Child ID Number <span class="opt-tag">(Optional - if available)</span></label>
+                  <input class="input mono" id="c-id" type="text" inputmode="numeric" maxlength="16" placeholder="Leave blank if not yet available" />
+                </div>
+                <div class="field" id="field-c-dob">
+                  <label for="c-dob">Date of Birth <span class="req">*</span></label>
+                  <input class="input" id="c-dob" type="date" required />
+                  <div id="c-age-display" class="age-badge hidden" aria-live="polite">🎂 Age: —</div>
+                  <span class="field-error">Please select the child's date of birth.</span>
+                </div>
+              </div>
+
+              <div class="form-section-title orange">🩺 Health &amp; Safety</div>
+
+              <div class="field" id="field-c-allergies">
+                <label for="c-allergies">Allergies <span class="req">*</span></label>
+                <div class="quick-chip-row mb-1">
+                  <button type="button" class="quick-chip" id="btn-allergy-none">✓ None (No Allergies)</button>
+                  <button type="button" class="quick-chip" data-allergy-preset="Peanuts">Peanuts</button>
+                  <button type="button" class="quick-chip" data-allergy-preset="Milk / Dairy">Milk / Dairy</button>
+                  <button type="button" class="quick-chip" data-allergy-preset="Eggs">Eggs</button>
+                </div>
+                <input class="input" id="c-allergies" type="text" placeholder="Type allergies or tap 'None' above" required />
+                <span class="field-error">Please enter allergies or tap "None".</span>
+              </div>
+
+              <div class="form-grid cols-2 mt-2">
+                <div class="field" id="field-c-med">
+                  <label for="c-med">Medical Conditions <span class="opt-tag">(Optional)</span></label>
+                  <input class="input" id="c-med" type="text" placeholder="e.g. Asthma, Epilepsy, or leave blank" />
+                </div>
+                <div class="field" id="field-c-emerg">
+                  <label for="c-emerg">Emergency Number <span class="req">*</span></label>
+                  <input class="input" id="c-emerg" type="tel" inputmode="tel" placeholder="e.g. 082 123 4567" required />
+                  <div class="quick-chip-row">
+                    <button type="button" class="quick-chip" id="btn-copy-parent-phone">Use Parent Phone</button>
+                    <button type="button" class="quick-chip" id="btn-copy-nok-phone">Use Next of Kin</button>
+                  </div>
+                  <span class="field-error">Please enter an emergency phone number.</span>
+                </div>
+              </div>
+
+              <div class="form-section-title">📑 Child Birth Certificate / Clinic Card <span class="opt-tag">(Optional)</span></div>
+              <div class="field">
+                <div class="upload-box" id="box-c-doc">
+                  <input type="file" id="c-doc" accept="image/*,.pdf" />
+                  <div class="upload-icon" aria-hidden="true">🍼</div>
+                  <div class="upload-title">Tap to Upload Birth Certificate or Clinic Card (Optional)</div>
+                  <div class="upload-sub">Photo or PDF — you can also add it later</div>
+                  <div id="preview-c-doc" class="hidden"></div>
+                </div>
+              </div>
+
+              <div class="form-nav-bar">
+                <button type="button" class="btn btn-outline" id="btn-back-step-1">← Parent Details</button>
+                <button type="button" class="btn btn-blue btn-lg" id="btn-to-step-3">Next: Fees &amp; Submit →</button>
+              </div>
+            </div>
+
+            <!-- STEP 3: FEES & PAYMENT -->
+            <div id="reg-step-3" class="hidden">
+              <div class="form-section-title green">💰 Fees Summary (Please Read Before Submitting)</div>
+
+              <div class="fee-box">
+                <div class="fee-row">
+                  <div>
+                    <span class="fee-row-title">Administration / Registration Fee</span>
+                    <span class="fee-row-note">Once-off — must be paid on registration</span>
+                  </div>
+                  <span class="fee-amt" id="fee-show-admin">R100</span>
+                </div>
+                <div class="fee-row">
+                  <div>
+                    <span class="fee-row-title">Monthly School Fees</span>
+                    <span class="fee-row-note">Per month (first month due on registration)</span>
+                  </div>
+                  <span class="fee-amt" id="fee-show-monthly">R300</span>
+                </div>
+                <div class="fee-row">
+                  <div>
+                    <span class="fee-row-title">Aftercare Fee</span>
+                    <span class="fee-row-note">Admin can edit later if needed</span>
+                  </div>
+                  <span class="fee-amt" id="fee-show-aftercare">R0</span>
+                </div>
+                <div class="fee-row">
+                  <div>
+                    <span class="fee-row-title">Transport Fee</span>
+                    <span class="fee-row-note">Admin can edit later if needed</span>
+                  </div>
+                  <span class="fee-amt" id="fee-show-transport">R0</span>
+                </div>
+                <div class="fee-row">
+                  <div>
+                    <span class="fee-row-title">Stationery Fee</span>
+                    <span class="fee-row-note">Admin can edit later if needed</span>
+                  </div>
+                  <span class="fee-amt" id="fee-show-stationery">R0</span>
+                </div>
+
+                <div class="fee-total-box">
+                  <div>
+                    <span class="fee-total-label">TOTAL DUE ON REGISTRATION</span>
+                    <span class="fee-total-breakdown" id="fee-show-breakdown">R100 Admin + R300 First Month</span>
+                  </div>
+                  <span class="fee-total-value" id="fee-show-total">R400</span>
+                </div>
+              </div>
+
+              <!-- Payment Date -->
+              <div class="field" id="field-pay-date">
+                <label style="font-size:16px; margin-bottom:4px;">When will you pay every month? <span class="req">*</span></label>
+                <div class="choice-grid cols-4" role="radiogroup" aria-label="Payment Date">
+                  <button type="button" class="choice-card" data-pay-date="1st">
+                    <span class="choice-big">1st</span>
+                    <span class="choice-small">of the month</span>
+                  </button>
+                  <button type="button" class="choice-card" data-pay-date="7th">
+                    <span class="choice-big">7th</span>
+                    <span class="choice-small">of the month</span>
+                  </button>
+                  <button type="button" class="choice-card" data-pay-date="15th">
+                    <span class="choice-big">15th</span>
+                    <span class="choice-small">of the month</span>
+                  </button>
+                  <button type="button" class="choice-card" data-pay-date="25th">
+                    <span class="choice-big">25th</span>
+                    <span class="choice-small">of the month</span>
+                  </button>
+                </div>
+                <input type="hidden" id="pay-date-val" value="" />
+                <span class="field-error">Please choose a payment date (1st, 7th, 15th, or 25th).</span>
+              </div>
+
+              <!-- Payment Method -->
+              <div class="field mt-3" id="field-pay-method">
+                <label style="font-size:16px; margin-bottom:4px;">How will you pay? <span class="req">*</span></label>
+                <div class="choice-grid cols-3" role="radiogroup" aria-label="Payment Method">
+                  <button type="button" class="choice-card" data-pay-method="Cash">
+                    <span style="font-size:24px;" aria-hidden="true">💵</span>
+                    <span class="choice-big" style="font-size:17px;">Cash</span>
+                  </button>
+                  <button type="button" class="choice-card" data-pay-method="EFT">
+                    <span style="font-size:24px;" aria-hidden="true">🏦</span>
+                    <span class="choice-big" style="font-size:17px;">EFT</span>
+                  </button>
+                  <button type="button" class="choice-card" data-pay-method="Capitec Pay">
+                    <span style="font-size:24px;" aria-hidden="true">📱</span>
+                    <span class="choice-big" style="font-size:17px;">Capitec Pay</span>
+                  </button>
+                </div>
+                <input type="hidden" id="pay-method-val" value="" />
+                <span class="field-error">Please choose Cash, EFT, or Capitec Pay.</span>
+                <div id="pay-method-hint" class="pay-info-box hidden"></div>
+              </div>
+
+              <!-- Quick Review Strip -->
+              <div class="popia-box mt-3" style="background:#F8FAFC; border-color:#CBD5E1; color:var(--ink);">
+                <span class="popia-icon" aria-hidden="true">✅</span>
+                <div id="review-summary-text" style="font-size:13.5px;"></div>
+              </div>
+
+              <div class="popia-box">
+                <span class="popia-icon" aria-hidden="true">🛡️</span>
+                <div>Your information will only be used for crèche registration at Badirile ECD Centre and will be kept private in line with POPIA.</div>
+              </div>
+
+              <div class="form-nav-bar">
+                <button type="button" class="btn btn-outline" id="btn-back-step-2">← Child Details</button>
+                <button type="submit" class="btn btn-green btn-lg" id="btn-submit-reg">🎉 Submit Registration</button>
+              </div>
+            </div>
+          </form>
+        </div>
+      </section>
+
+      <!-- ============ VIEW 3: REGISTRATION SUCCESS ============ -->
+      <section id="view-success" class="view-section" aria-labelledby="success-title">
+        <div class="panel">
+          <div class="success-hero">
+            <div class="success-circle" aria-hidden="true">✓</div>
+            <h1 class="panel-title" id="success-title">Registration Received!</h1>
+            <p class="panel-subtitle">Thank you! Badirile Early Childhood Development Centre has received your child's registration.</p>
+            <div class="ref-pill" id="success-ref">BAD-2026-001</div>
+          </div>
+
+          <div class="fee-box" id="success-summary-box"></div>
+
+          <div class="hero-cta-grid">
+            <a class="btn btn-whatsapp btn-lg btn-full-row" id="success-wa-btn" href="https://wa.me/27661609051" target="_blank" rel="noopener noreferrer">
+              💬 Send Proof of Payment on WhatsApp (066 160 9051)
+            </a>
+            <button type="button" class="btn btn-blue" id="success-go-portal">Go to My Parent Portal</button>
+            <button type="button" class="btn btn-outline" id="success-go-home">Back to Home</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ VIEW 4: PARENT LOGIN ============ -->
+      <section id="view-parent-login" class="view-section" aria-labelledby="plogin-title">
+        <div class="back-bar">
+          <button type="button" class="back-btn" data-nav="home">← Back to Home</button>
+        </div>
+
+        <div class="panel" style="max-width:480px;">
+          <div class="text-center mb-2">
+            <div style="font-size:44px; line-height:1;" aria-hidden="true">👪</div>
+            <h1 class="panel-title mt-1" id="plogin-title">Parent Login</h1>
+            <p class="panel-subtitle">See your child's registration status, fees, and documents.</p>
+          </div>
+
+          <form id="parent-login-form" novalidate>
+            <div class="field">
+              <label for="pl-ident">Phone Number or ID Number</label>
+              <input class="input" id="pl-ident" type="text" placeholder="e.g. 082 555 0142" required />
+            </div>
+            <div class="field mt-2">
+              <label for="pl-pass">Password</label>
+              <div class="pw-wrap">
+                <input class="input" id="pl-pass" type="password" placeholder="Enter your password" required />
+                <button type="button" class="pw-toggle" data-toggle-pw="pl-pass">Show</button>
+              </div>
+            </div>
+            <p id="pl-error" class="field-error" style="display:none; margin-top:8px;"></p>
+
+            <button type="submit" class="btn btn-blue btn-lg btn-block mt-3">Log In as Parent</button>
+          </form>
+
+          <div class="text-center mt-2">
+            <button type="button" class="btn btn-ghost" data-nav="register">New parent? <strong>Register your child here →</strong></button>
+          </div>
+
+          <div class="popia-box">
+            <span class="popia-icon" aria-hidden="true">🛡️</span>
+            <div>Your information will only be used for crèche registration at Badirile ECD Centre and will be kept private in line with POPIA.</div>
+          </div>
+
+          <div class="demo-box">
+            <strong>Demo Parent Login (for testing):</strong>
+            <div class="demo-row">
+              <span>Phone: <code class="mono">0825550142</code> · Pass: <code class="mono">Parent123!</code></span>
+              <button type="button" class="btn btn-sm btn-outline" id="fill-demo-parent">Fill Demo</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ VIEW 5: PARENT DASHBOARD ============ -->
+      <section id="view-parent-dashboard" class="view-section" aria-labelledby="pdash-title">
+        <div class="panel panel-wide" style="max-width:820px;">
+          <div class="panel-header">
+            <div>
+              <h1 class="panel-title" id="pdash-title">My Family Portal</h1>
+              <p class="panel-subtitle" id="pdash-welcome">Welcome back!</p>
+            </div>
+            <div style="display:flex; gap:8px; flex-wrap:wrap;">
+              <button type="button" class="btn btn-green btn-sm" id="pdash-add-child">+ Register Another Child</button>
+              <button type="button" class="btn btn-outline btn-sm" id="pdash-logout">Log Out</button>
+            </div>
+          </div>
+
+          <!-- Parent Profile Card (Masked ID for privacy!) -->
+          <div id="pdash-parent-card" class="child-card" style="background:#F8FAFC;"></div>
+
+          <h2 class="form-section-title green">🧒 My Registered Child(ren)</h2>
+          <div id="pdash-children-list"></div>
+
+          <div class="popia-box">
+            <span class="popia-icon" aria-hidden="true">🔒</span>
+            <div>
+              <strong>Your Data Is Private (POPIA):</strong>
+              You can only view your own family's information. Other parents can never see your details or ID number.
+              Your information will only be used for crèche registration at Badirile ECD Centre and will be kept private in line with POPIA.
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ VIEW 6: ADMIN LOGIN ============ -->
+      <section id="view-admin-login" class="view-section" aria-labelledby="alogin-title">
+        <div class="back-bar">
+          <button type="button" class="back-btn" data-nav="home">← Back to Home</button>
+        </div>
+
+        <div class="panel" style="max-width:460px; border-color:#1E293B;">
+          <div class="text-center mb-2">
+            <div style="font-size:44px; line-height:1;" aria-hidden="true">🔐</div>
+            <h1 class="panel-title mt-1" id="alogin-title">Admin Login</h1>
+            <p class="panel-subtitle">Staff &amp; Principal only — Badirile ECD Centre</p>
+          </div>
+
+          <form id="admin-login-form" novalidate>
+            <div class="field">
+              <label for="al-user">Admin Email or Username</label>
+              <input class="input" id="al-user" type="text" placeholder="admin@badirile.co.za" autocomplete="username" required />
+            </div>
+            <div class="field mt-2">
+              <label for="al-pass">Admin Password</label>
+              <div class="pw-wrap">
+                <input class="input" id="al-pass" type="password" placeholder="Enter admin password" autocomplete="current-password" required />
+                <button type="button" class="pw-toggle" data-toggle-pw="al-pass">Show</button>
+              </div>
+            </div>
+            <p id="al-error" class="field-error" style="display:none; margin-top:8px;"></p>
+
+            <button type="submit" class="btn btn-navy btn-lg btn-block mt-3">Enter Admin Dashboard</button>
+          </form>
+
+          <div class="demo-box">
+            <strong>Demo Admin Login (for testing):</strong>
+            <div class="demo-row">
+              <span><code class="mono">admin@badirile.co.za</code> · <code class="mono">Badirile2026!</code></span>
+              <button type="button" class="btn btn-sm btn-outline" id="fill-demo-admin">Fill Demo</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ VIEW 7: ADMIN DASHBOARD ============ -->
+      <section id="view-admin-dashboard" class="view-section" aria-labelledby="adash-title">
+        <div class="panel panel-wide">
+          <div class="panel-header">
+            <div>
+              <h1 class="panel-title" id="adash-title">Admin Dashboard</h1>
+              <p class="panel-subtitle">Badirile ECD Centre · Brandvlei Badirile Location, Randfontein, 1759 — DSD Registration Register</p>
+            </div>
+            <div style="display:flex; gap:8px; flex-wrap:wrap;">
+              <button type="button" class="btn btn-outline btn-sm" id="btn-admin-settings">⚙️ Fees &amp; Logo</button>
+              <button type="button" class="btn btn-red btn-sm" id="btn-admin-logout">Log Out</button>
+            </div>
+          </div>
+
+          <!-- Export Toolbar -->
+          <div class="admin-toolbar">
+            <button type="button" class="btn btn-green btn-sm" id="btn-export-excel">📊 Export Excel (.xls)</button>
+            <button type="button" class="btn btn-blue btn-sm" id="btn-export-pdf">📄 Export DSD PDF</button>
+            <button type="button" class="btn btn-outline btn-sm" id="btn-print-dsd">🖨️ Print Register</button>
+            <button type="button" class="btn btn-outline btn-sm" id="btn-export-csv">⬇️ CSV</button>
+          </div>
+
+          <!-- Summary KPIs -->
+          <div class="kpi-grid" id="admin-kpis"></div>
+
+          <!-- Search & Date Filter -->
+          <div class="filter-row">
+            <input class="input" id="admin-search" type="search" placeholder="🔍 Search child name, parent name, ID, or phone..." />
+            <select class="select" id="admin-date-filter" aria-label="Filter by payment date">
+              <option value="all">All Payment Dates</option>
+              <option value="1st">Pay Date: 1st</option>
+              <option value="7th">Pay Date: 7th</option>
+              <option value="15th">Pay Date: 15th</option>
+              <option value="25th">Pay Date: 25th</option>
+            </select>
+          </div>
+
+          <!-- Quick Filter Pills -->
+          <div class="filter-pills" id="admin-filter-pills" role="tablist">
+            <button type="button" class="filter-pill active" data-filter="all">All</button>
+            <button type="button" class="filter-pill" data-filter="pending">Pending</button>
+            <button type="button" class="filter-pill" data-filter="approved">Approved</button>
+            <button type="button" class="filter-pill" data-filter="rejected">Rejected</button>
+            <button type="button" class="filter-pill" data-filter="missing-id">Missing ID Copy</button>
+            <button type="button" class="filter-pill" data-filter="admin-unpaid">R100 Unpaid</button>
+            <button type="button" class="filter-pill" data-filter="monthly-unpaid">R300 Unpaid</button>
+          </div>
+
+          <!-- Desktop Table -->
+          <div class="table-wrap">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th>Child &amp; Parent</th>
+                  <th>Parent ID &amp; Phone</th>
+                  <th>Documents</th>
+                  <th>Fees &amp; Payment</th>
+                  <th>Status</th>
+                  <th>Actions</th>
+                </tr>
+              </thead>
+              <tbody id="admin-table-body"></tbody>
+            </table>
+          </div>
+
+          <!-- Mobile Cards -->
+          <div class="admin-cards" id="admin-mobile-cards"></div>
+
+          <div id="admin-empty" class="empty-state hidden">
+            <div style="font-size:34px;" aria-hidden="true">📭</div>
+            <p><strong>No registrations match your search or filter.</strong></p>
+          </div>
+
+          <div class="popia-box mt-3">
+            <span class="popia-icon" aria-hidden="true">🔒</span>
+            <div>
+              <strong>Admin Confidentiality Reminder (POPIA):</strong>
+              Parent and child ID numbers are visible only to authorised Admin staff for Department of Social Development compliance and crèche records.
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer class="site-footer">
+      <p><strong>Badirile Early Childhood Development Centre</strong> · Brandvlei Badirile Location, Randfontein, 1759</p>
+      <p class="footer-popia">Your information will only be used for crèche registration at Badirile ECD Centre and will be kept private in line with POPIA</p>
+      <p>WhatsApp Support: <a class="footer-wa" href="https://wa.me/27661609051?text=Hello%20Badirile%20ECD%20Centre" target="_blank" rel="noopener noreferrer">066 160 9051</a></p>
+    </footer>
+  </div>
+
+  <!-- ==================== FLOATING GREEN WHATSAPP BUTTON (EVERY PAGE) ==================== -->
+  <a class="wa-fab" href="https://wa.me/27661609051?text=Hello%20Badirile%20ECD%20Centre%2C%20I%20have%20a%20question%20about%20registration." target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp 066 160 9051">
+    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+      <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38c1.45.79 3.08 1.21 4.79 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.82 14.01c-.24.68-1.42 1.3-1.95 1.38-.5.08-1.13.11-1.82-.11-.42-.13-.96-.31-1.65-.61-2.9-1.25-4.79-4.18-4.94-4.38-.15-.2-1.18-1.57-1.18-2.99 0-1.42.75-2.12 1.01-2.41.27-.29.58-.36.78-.36h.56c.18 0 .42-.07.66.5.24.58.83 2.02.9 2.17.07.15.12.32.02.52-.1.2-.15.32-.29.49-.15.17-.31.38-.44.51-.15.15-.3.31-.13.6.17.29.76 1.25 1.63 2.03 1.12 1 2.06 1.31 2.35 1.46.29.15.46.12.63-.07.17-.2.73-.85.92-1.14.2-.29.39-.24.66-.15.27.1 1.7.8 1.99.95.29.15.49.22.56.34.07.12.07.7-.17 1.38z"/>
+    </svg>
+    <span>WhatsApp<span style="display:block; font-size:11px; font-weight:700; line-height:1; opacity:0.95;">066 160 9051</span></span>
+  </a>
+
+  <!-- ==================== MODAL: ADMIN REGISTRATION DETAIL / EDIT ==================== -->
+  <div class="modal-overlay" id="modal-detail" role="dialog" aria-modal="true" aria-labelledby="modal-detail-title">
+    <div class="modal-box">
+      <div class="modal-head">
+        <h3 id="modal-detail-title">Registration Details</h3>
+        <button type="button" class="modal-close" data-close-modal="modal-detail" aria-label="Close">×</button>
+      </div>
+      <div class="modal-body" id="modal-detail-body"></div>
+      <div class="modal-foot" id="modal-detail-foot"></div>
+    </div>
+  </div>
+
+  <!-- ==================== MODAL: CENTRE & FEE SETTINGS ==================== -->
+  <div class="modal-overlay" id="modal-settings" role="dialog" aria-modal="true" aria-labelledby="modal-settings-title">
+    <div class="modal-box" style="max-width:520px;">
+      <div class="modal-head">
+        <h3 id="modal-settings-title">Centre, Logo &amp; Default Fee Settings</h3>
+        <button type="button" class="modal-close" data-close-modal="modal-settings" aria-label="Close">×</button>
+      </div>
+      <div class="modal-body">
+        <p class="text-muted">Update default fees shown to new parents before submitting. You can also edit fees per child inside each registration.</p>
+        <div class="form-grid cols-2 mt-2">
+          <div class="field">
+            <label for="set-admin-fee">Admin / Reg Fee (R)</label>
+            <input class="input" id="set-admin-fee" type="number" min="0" step="10" />
+          </div>
+          <div class="field">
+            <label for="set-monthly-fee">Monthly Fee (R)</label>
+            <input class="input" id="set-monthly-fee" type="number" min="0" step="10" />
+          </div>
+          <div class="field">
+            <label for="set-aftercare-fee">Aftercare Fee (R)</label>
+            <input class="input" id="set-aftercare-fee" type="number" min="0" step="10" />
+          </div>
+          <div class="field">
+            <label for="set-transport-fee">Transport Fee (R)</label>
+            <input class="input" id="set-transport-fee" type="number" min="0" step="10" />
+          </div>
+          <div class="field">
+            <label for="set-stationery-fee">Stationery Fee (R)</label>
+            <input class="input" id="set-stationery-fee" type="number" min="0" step="10" />
+          </div>
+        </div>
+
+        <div class="form-section-title mt-3">🖼️ Replace Centre Logo</div>
+        <div class="upload-box">
+          <input type="file" id="set-logo-file" accept="image/*" />
+          <div class="upload-title">Tap to Replace Badirile Logo</div>
+          <div class="upload-sub">Upload a new image to override the current logo at the top</div>
+        </div>
+        <button type="button" class="btn btn-outline btn-sm mt-1" id="btn-reset-logo">Reset to Official Badirile Logo</button>
+
+        <div class="form-section-title orange mt-3">🔑 Change Admin Password (Optional)</div>
+        <div class="field">
+          <label for="set-new-pw">New Admin Password</label>
+          <input class="input" id="set-new-pw" type="password" placeholder="Leave blank to keep current" />
+        </div>
+
+        <div class="mt-3" style="padding-top:12px; border-top:1px solid var(--border);">
+          <button type="button" class="btn btn-outline btn-sm" id="btn-reset-demo">↺ Restore Sample Demo Data</button>
+        </div>
+      </div>
+      <div class="modal-foot">
+        <button type="button" class="btn btn-outline btn-sm" data-close-modal="modal-settings">Cancel</button>
+        <button type="button" class="btn btn-green btn-sm" id="btn-save-settings">Save Settings</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== MODAL: DOCUMENT PREVIEW ==================== -->
+  <div class="modal-overlay" id="modal-doc" role="dialog" aria-modal="true" aria-labelledby="modal-doc-title">
+    <div class="modal-box" style="max-width:600px;">
+      <div class="modal-head">
+        <h3 id="modal-doc-title">Document Preview</h3>
+        <button type="button" class="modal-close" data-close-modal="modal-doc" aria-label="Close">×</button>
+      </div>
+      <div class="modal-body text-center" id="modal-doc-body"></div>
+      <div class="modal-foot">
+        <a class="btn btn-blue btn-sm hidden" id="modal-doc-download" download>⬇️ Download File</a>
+        <button type="button" class="btn btn-outline btn-sm" data-close-modal="modal-doc">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== MODAL: CUSTOM CONFIRM ==================== -->
+  <div class="modal-overlay" id="modal-confirm" role="dialog" aria-modal="true">
+    <div class="modal-box" style="max-width:400px;">
+      <div class="modal-head">
+        <h3 id="confirm-title">Please Confirm</h3>
+        <button type="button" class="modal-close" data-close-modal="modal-confirm" aria-label="Close">×</button>
+      </div>
+      <div class="modal-body">
+        <p id="confirm-msg" style="margin:0; font-size:15px;"></p>
+      </div>
+      <div class="modal-foot">
+        <button type="button" class="btn btn-outline btn-sm" data-close-modal="modal-confirm">Cancel</button>
+        <button type="button" class="btn btn-red btn-sm" id="confirm-ok-btn">Confirm</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== PRINTABLE DSD REPORT AREA ==================== -->
+  <div id="print-report-area"></div>
+
+  <!-- ==================== TOASTS ==================== -->
+  <div class="toast-container" id="toast-container" aria-live="polite"></div>
+
+  <script src="./app.js"></script>
+</body>
+</html>
